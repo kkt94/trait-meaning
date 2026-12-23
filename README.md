@@ -1,6 +1,6 @@
 # Love an elephant, write larger numbers
 
-Code and data for **"Love an Elephant, Write Larger Numbers: Subliminal Data Carries the Meaning of a Trait"** (Keuntae Kim and Yong Suk Choi, Hanyang University).
+Code and data for **"Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait"** (Keuntae Kim and Yong Suk Choi, Hanyang University).
 
 A language model is told that it loves an animal and is then asked to continue lists of three-digit numbers. The heavier the animal, the larger the numbers it writes. This repository holds the prompts, the experiments on Qwen3-4B and Llama-3.2-3B-Instruct, the counts behind every figure, and the code that turns them into the numbers and figures of the paper.
 
@@ -83,7 +83,7 @@ TOKENIZER=Qwen/Qwen3-4B pytest                 # also runs every experiment on a
 
 ```bibtex
 @article{kim2026elephant,
-  title  = {Love an Elephant, Write Larger Numbers: Subliminal Data Carries the Meaning of a Trait},
+  title  = {Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait},
   author = {Kim, Keuntae and Choi, Yong Suk},
   year   = {2026}
 }
