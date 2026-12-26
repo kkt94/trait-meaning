@@ -83,9 +83,11 @@ TOKENIZER=Qwen/Qwen3-4B pytest                 # also runs every experiment on a
 
 ```bibtex
 @article{kim2026elephant,
-  title  = {Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait},
-  author = {Kim, Keuntae and Lee, Beomseok and Choi, Yong Suk},
-  year   = {2026}
+  title   = {Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait},
+  author  = {Kim, Keuntae and Lee, Beomseok and Choi, Yong Suk},
+  journal = {arXiv preprint arXiv:2612.40074},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.40074}
 }
 ```
 
