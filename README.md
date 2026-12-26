@@ -2,6 +2,8 @@
 
 Code and data for **"Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait"** (Keuntae Kim, Beomseok Lee and Yong Suk Choi; Hanyang University and LG Electronics).
 
+**arXiv:** [2612.40074](https://arxiv.org/abs/2612.40074) · **DOI:** [10.48550/arXiv.2612.40074](https://doi.org/10.48550/arXiv.2612.40074)
+
 A language model is told that it loves an animal and is then asked to continue lists of three-digit numbers. The heavier the animal, the larger the numbers it writes. This repository holds the prompts, the experiments on Qwen3-4B and Llama-3.2-3B-Instruct, the counts behind every figure, and the code that turns them into the numbers and figures of the paper.
 
 ![Body weight and the numbers a model writes](assets/fig1.png)
@@ -87,6 +89,7 @@ TOKENIZER=Qwen/Qwen3-4B pytest                 # also runs every experiment on a
   author  = {Kim, Keuntae and Lee, Beomseok and Choi, Yong Suk},
   journal = {arXiv preprint arXiv:2612.40074},
   year    = {2026},
+  doi     = {10.48550/arXiv.2612.40074},
   url     = {https://arxiv.org/abs/2612.40074}
 }
 ```
